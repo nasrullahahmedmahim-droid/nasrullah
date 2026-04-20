@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Dowry Calculator (Awareness Tool)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Page 1: Intro Screen -->
+    <div id="introPage" class="page active">
+        <div class="intro-container">
+            <div class="intro-content">
+                <h1 class="hero-text">Some traditions deserve to be questioned.</h1>
+                <p class="subtext">This tool doesn't define value. It reveals assumptions.</p>
+                <button id="enterBtn" class="enter-btn">Enter Experience</button>
+                <footer class="intro-footer">
+                    <p>Created by Nasrullah Ahmed to spark thought.</p>
+                </footer>
+            </div>
+        </div>
+    </div>
+
+    <!-- Page 2: Main Calculator -->
+    <div id="mainPage" class="page">
+        <!-- Navbar -->
+        <nav class="navbar">
+            <div class="nav-brand">AI Calculator</div>
+            <div class="nav-menu">
+                <a href="#" class="nav-link">Buy</a>
+                <a href="#" class="nav-link">Chat</a>
+                <a href="#" class="nav-link">Find Partner</a>
+                <a href="#" class="nav-link">About</a>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <div class="main-container">
+            <div class="calculator-card">
+                <div class="photo-sticker">
+                    <img src="mhim.jpg" alt="Nasrullah Ahmed" class="profile-photo">
+                    <div class="sticker-label">Created by</div>
+                </div>
+                <h2 class="calculator-title">AI Dowry Calculator</h2>
+                <p class="calculator-subtitle">An awareness tool for social reflection</p>
+                
+                <div class="input-section">
+                    <div class="input-group">
+                        <label for="income" class="input-label">Monthly Income (BDT)</label>
+                        <input type="number" id="income" class="input-field" placeholder="Enter your monthly income">
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="fatherIncome" class="input-label">Father's Income (BDT)</label>
+                        <input type="number" id="fatherIncome" class="input-field" placeholder="Enter father's monthly income">
+                    </div>
+                    
+                    <button id="calculateBtn" class="calculate-btn">Calculate</button>
+                </div>
+
+                <div id="resultSection" class="result-section hidden">
+                    <div class="result-card">
+                        <h3 class="result-title">Estimated Dowry</h3>
+                        <div id="dowryRange" class="dowry-range"></div>
+                        <div id="message" class="result-message"></div>
+                    </div>
+                </div>
+
+                <div id="insightSection" class="insight-section">
+                    <button id="insightBtn" class="insight-btn">Generate Insight</button>
+                    <div id="insightText" class="insight-text"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
